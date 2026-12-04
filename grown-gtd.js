@@ -4,9 +4,23 @@ const endpoint = "https://yymwpnztjlyfxongwmsw.supabase.co/functions/v1/totz-gro
 const form = document.querySelector("#gtd-form");
 const status = document.querySelector("#status");
 const button = document.querySelector("#submit");
+const fields = document.querySelector("#application-fields");
+const postLink = document.querySelector("#official-post");
+const pending = document.querySelector("#post-pending");
+// Set to the official Free Mint GTD post after it is published.
+const officialPost = "";
+const postPublished = /^https:\/\/x\.com\/WeAreTOTZ\/status\/\d+$/i.test(officialPost);
+
+if (postPublished) {
+  postLink.href = officialPost;
+  postLink.hidden = false;
+  pending.hidden = true;
+  fields.disabled = false;
+}
 
 form.addEventListener("submit", async (event) => {
   event.preventDefault();
+  if (!postPublished || !form.reportValidity()) return;
   const provider = window.ethereum;
   if (!provider?.request) {
     status.textContent = "Open this page in your wallet browser or use a browser with an EVM wallet extension.";
