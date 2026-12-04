@@ -41,6 +41,16 @@
   ],
   "redirects": [
     {
+      "source": "/grown-gtd",
+      "destination": "/grown",
+      "permanent": true
+    },
+    {
+      "source": "/grown-giveaway",
+      "destination": "/grown",
+      "permanent": true
+    },
+    {
       "source": "/forge/gtd-check",
       "destination": "/forge/floor-guard",
       "permanent": true

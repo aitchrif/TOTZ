@@ -6,7 +6,7 @@ Status: PLANNING / PRE-LAUNCH — This record distinguishes confirmed direction 
 
 ## 2026-12-04 — Community Free Mint GTD applications
 
-- Entry point: `/grown-gtd` from the homepage. The existing GROWN giveaway remains on `/grown`.
+- The homepage links to the single public GROWN application page at `/grown`. The older `/grown-gtd` and `/grown-giveaway` links redirect to it. The old giveaway page was retired and its historical records were preserved.
 - Each application includes the applicant's X username and a signed wallet address. Applications are stored privately in `public.totz_grown_gtd_applications`, one row per wallet, with server submission time.
 - The form collects applications for team review. GTD spot counts, selection rules, dates and the final allowlist require a separate decision. Existing holder allocations are handled separately.
 
