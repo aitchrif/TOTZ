@@ -3,58 +3,96 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#11120f">
+  <meta name="theme-color" content="#FFF3DC">
   <meta name="description" content="Apply for a community spot on the TOTZ: GROWN Free Mint GTD allowlist.">
   <meta property="og:title" content="TOTZ: GROWN | Free Mint GTD">
   <meta property="og:image" content="https://www.wearetotz.xyz/assets/grown-hidden.webp">
   <link rel="canonical" href="https://www.wearetotz.xyz/grown">
-  <title>Free Mint GTD | TOTZ: GROWN</title>
+  <title>TOTZ: GROWN | Free Mint GTD</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800;900&amp;family=Nunito:wght@400;600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&amp;family=Nunito:wght@400;600;700;800;900&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/grown-gtd.css">
   <script type="module" src="/grown-gtd.js"></script>
 </head>
 <body>
-  <header class="site-header shell">
-    <nav aria-label="Main navigation">
-      <a class="brand" href="/">TOTZ<span>.</span></a>
-      <a class="home-link" href="/">Back to TOTZ</a>
+  <header class="wrap">
+    <nav class="nav" aria-label="Main navigation">
+      <a class="logo" href="/"><span class="dot" aria-hidden="true"></span>TOTZ</a>
+      <a class="back" href="/">Back to TOTZ</a>
     </nav>
   </header>
-  <main class="shell">
-    <section class="hero" aria-labelledby="title">
-      <img src="/assets/grown-hidden.webp" alt="" fetchpriority="high">
-      <div class="hero-copy">
-        <p class="collection">TOTZ: GROWN</p>
-        <h1 id="title">FREE MINT<br><span>GTD.</span></h1>
-        <p>Apply for a spot on the GROWN community allowlist.</p>
+  <main>
+    <section class="wrap" aria-labelledby="title">
+      <div class="hero">
+        <div>
+          <p class="eyebrow">☁️ WE WERE NEVER GOING TO STAY KIDS FOREVER.</p>
+          <h1 id="title">TOTZ:<span>GROWN.</span></h1>
+          <p class="lead">The universe is expanding. Apply for a community spot on the GROWN free mint allowlist.</p>
+          <div class="stats">
+            <div class="stat"><b>GTD</b><span>FREE MINT<br>APPLICATION</span></div>
+            <div class="stat"><b>2</b><span>STEPS<br>ON X</span></div>
+          </div>
+          <a class="btn" href="#missions">See how to apply</a>
+        </div>
+        <figure class="stage">
+          <div class="visual">
+            <img class="art" src="/assets/grown-hidden.webp" alt="TOTZ: GROWN character in shadow with blue and violet rim lighting" fetchpriority="high">
+            <span class="stamp">OFFICIAL TEASER</span>
+            <p>A NEW GENERATION IS COMING.</p>
+          </div>
+          <figcaption class="stage-foot">THE NEXT GENERATION</figcaption>
+        </figure>
       </div>
     </section>
-    <section class="application" aria-labelledby="requirements">
-      <h2 id="requirements">Before you apply</h2>
-      <ol class="missions">
-        <li>Like the official Free Mint GTD post on X.</li>
-        <li>Repost it from the X account you apply with.</li>
-      </ol>
-      <a id="official-post" class="post-link" target="_blank" rel="noopener noreferrer" hidden>Open official post on X</a>
-      <p id="post-pending" class="availability">Applications open once the official post is live.</p>
-      <form id="gtd-form" method="post" aria-labelledby="form-title">
-        <fieldset id="application-fields" disabled>
-          <legend id="form-title">Your application</legend>
-          <label for="handle">X username</label>
-          <input id="handle" name="handle" placeholder="@yourusername" autocomplete="off" autocapitalize="none" spellcheck="false" maxlength="16" pattern="@?[A-Za-z0-9_]{1,15}" required>
-          <label class="check" for="completed">
-            <input id="completed" name="completed" type="checkbox" required>
-            <span>I liked and reposted the official post.</span>
-          </label>
-          <button id="submit" type="submit" aria-describedby="wallet-help">Connect wallet and apply</button>
-        </fieldset>
-        <p id="wallet-help">Sign a message to verify your wallet. The signature costs no gas. The TOTZ team reviews the X actions before confirming a spot.</p>
-        <p id="status" role="status" aria-live="polite"></p>
-        <noscript><p>Enable JavaScript to submit an application.</p></noscript>
-      </form>
-    </section>
+    <div class="ribbon">TOTZ: GROWN <b aria-hidden="true">✳</b> FREE MINT GTD <b aria-hidden="true">✳</b> THE NEXT CHAPTER</div>
+    <div class="wrap">
+      <section class="missions" id="missions" aria-labelledby="requirements">
+        <header class="heading">
+          <span class="pill">TWO STEPS ON X</span>
+          <h2 id="requirements">Before you apply</h2>
+          <p>Use the same X account for both steps and the application.</p>
+        </header>
+        <div class="cards">
+          <article class="card">
+            <span class="glyph" aria-hidden="true">♥</span>
+            <h3>Like</h3>
+            <p>Like the official Free Mint GTD post on X.</p>
+          </article>
+          <article class="card">
+            <span class="glyph" aria-hidden="true">↻</span>
+            <h3>Repost</h3>
+            <p>Repost the official post from the account you apply with.</p>
+          </article>
+        </div>
+        <div class="campaign-link">
+          <a id="official-post" class="btn" target="_blank" rel="noopener noreferrer" hidden>Open official post on X</a>
+          <p id="post-pending" role="status">Applications open once the official post is live.</p>
+        </div>
+      </section>
+      <section class="entry" aria-labelledby="application">
+        <div>
+          <span class="pill">FREE MINT GTD</span>
+          <h2 id="application">Your next chapter starts here.</h2>
+          <p>The TOTZ team reviews the X actions before confirming a spot.</p>
+        </div>
+        <form class="form" id="gtd-form" method="post" aria-labelledby="form-title">
+          <fieldset id="application-fields" disabled>
+            <legend id="form-title">Your application</legend>
+            <label for="handle">X username</label>
+            <input id="handle" name="handle" placeholder="@yourusername" autocomplete="off" autocapitalize="none" spellcheck="false" maxlength="16" pattern="@?[A-Za-z0-9_]{1,15}" required>
+            <label class="check" for="completed">
+              <input id="completed" name="completed" type="checkbox" required>
+              <span>I liked and reposted the official post.</span>
+            </label>
+            <button id="submit" type="submit" aria-describedby="wallet-help">Connect wallet and apply</button>
+          </fieldset>
+          <p id="wallet-help">Sign a message to verify your wallet. The signature costs no gas.</p>
+          <p id="status" role="status" aria-live="polite"></p>
+          <noscript><p>Enable JavaScript to submit an application.</p></noscript>
+        </form>
+      </section>
+    </div>
   </main>
 </body>
 </html>
