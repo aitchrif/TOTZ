@@ -4,9 +4,43 @@ const endpoint = "https://yymwpnztjlyfxongwmsw.supabase.co/functions/v1/totz-gro
 const form = document.querySelector("#gtd-form");
 const status = document.querySelector("#status");
 const button = document.querySelector("#submit");
+const fields = document.querySelector("#application-fields");
+const pending = document.querySelector("#post-pending");
+const socialSteps = document.querySelector("#social-steps");
+const gate = document.querySelector("#gate-status");
+const steps = [
+  { link: document.querySelector('[data-post-link="like"]'), confirmation: document.querySelector("#liked") },
+  { link: document.querySelector('[data-post-link="repost"]'), confirmation: document.querySelector("#reposted") },
+];
+// Set to the official Free Mint GTD post after it is published.
+const officialPost = "";
+const postPublished = /^https:\/\/x\.com\/WeAreTOTZ\/status\/\d+$/i.test(officialPost);
+const requirementsConfirmed = () => postPublished &&
+  steps.every(({ confirmation }) => !confirmation.disabled && confirmation.checked);
+
+function syncGate() {
+  const unlocked = requirementsConfirmed();
+  fields.hidden = !unlocked;
+  fields.disabled = !unlocked;
+  gate.textContent = unlocked ? "Both steps confirmed. You can now apply." : "Confirm both steps to unlock the form.";
+}
+
+if (postPublished) {
+  for (const { link, confirmation } of steps) {
+    link.href = officialPost;
+    confirmation.checked = false;
+    link.addEventListener("click", () => { confirmation.disabled = false; });
+    confirmation.addEventListener("change", syncGate);
+  }
+  pending.hidden = true;
+  socialSteps.hidden = false;
+  gate.hidden = false;
+  syncGate();
+}
 
 form.addEventListener("submit", async (event) => {
   event.preventDefault();
+  if (button.disabled || !requirementsConfirmed() || !form.reportValidity()) return;
   const provider = window.ethereum;
   if (!provider?.request) {
     status.textContent = "Open this page in your wallet browser or use a browser with an EVM wallet extension.";

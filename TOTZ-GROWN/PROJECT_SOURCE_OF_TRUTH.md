@@ -9,6 +9,7 @@ Status: PLANNING / PRE-LAUNCH — This record distinguishes confirmed direction 
 - The homepage links to the single public GROWN application page at `/grown`. The older `/grown-gtd` and `/grown-giveaway` links redirect to it. The old giveaway page was retired and its historical records were preserved.
 - Each application includes the applicant's X username and a signed wallet address. Applications are stored privately in `public.totz_grown_gtd_applications`, one row per wallet, with server submission time.
 - The form collects applications for team review. GTD spot counts, selection rules, dates and the final allowlist require a separate decision. Existing holder allocations are handled separately.
+- Applicants open the Like and Repost links to the official GTD post, then confirm each step to unlock the form. This is self-confirmation for the team to review. The page displays a pending notice and keeps registration closed until the official post URL is set.
 
 ## LATEST OVERRIDING OWNER DECISION — 2026-10-31: OPENSea HOLDER MINT, NOT AIRDROP
 - **TOTZ: GROWN total target supply: 2,222 NFT**; owner selected as final collection policy direction, pending contract deployment and reconciliation of previous public promises.
