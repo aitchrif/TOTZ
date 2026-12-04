@@ -4,6 +4,12 @@ Last updated: 2026-10-31
 Project owner workspace: aitchrif/TOTZ
 Status: PLANNING / PRE-LAUNCH — This record distinguishes confirmed direction from proposals. Do not treat it as an allowlist or executed snapshot.
 
+## 2026-12-04 — Community Free Mint GTD applications
+
+- Entry point: `/grown-gtd` from the homepage. The existing GROWN giveaway remains on `/grown`.
+- Each application includes the applicant's X username and a signed wallet address. Applications are stored privately in `public.totz_grown_gtd_applications`, one row per wallet, with server submission time.
+- The form collects applications for team review. GTD spot counts, selection rules, dates and the final allowlist require a separate decision. Existing holder allocations are handled separately.
+
 ## LATEST OVERRIDING OWNER DECISION — 2026-10-31: OPENSea HOLDER MINT, NOT AIRDROP
 - **TOTZ: GROWN total target supply: 2,222 NFT**; owner selected as final collection policy direction, pending contract deployment and reconciliation of previous public promises.
 - **Distribution mode changed:** **eligible users mint themselves on an OpenSea Drop page**, NOT a direct project-sponsored airdrop. Previous DIRECT_AIRDROP_NO_HOLDER_MINT_PLAN.md is SUPERSEDED and is historical only.

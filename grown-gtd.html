@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Apply for a TOTZ: GROWN community free mint spot.">
+  <title>Free Mint Application | TOTZ: GROWN</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&amp;family=Nunito:wght@400;600;700;800&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/grown-gtd.css">
+  <script type="module" src="/grown-gtd.js"></script>
+</head>
+<body>
+  <nav aria-label="Main navigation"><a class="logo" href="/">TOTZ</a><a href="/grown">GROWN Giveaway</a></nav>
+  <main>
+    <div class="intro">
+      <img src="/assets/grown-hidden.webp" alt="" width="520" height="520">
+      <div>
+        <p class="eyebrow">TOTZ: GROWN</p>
+        <h1>Apply for a GTD free mint</h1>
+        <p>Apply for a community spot on the GROWN free mint allowlist. The TOTZ team reviews applications before confirming spots.</p>
+      </div>
+    </div>
+    <form id="gtd-form">
+      <h2>Your application</h2>
+      <label for="handle">X username</label>
+      <input id="handle" name="handle" placeholder="@yourusername" autocomplete="off" maxlength="16" pattern="@?[A-Za-z0-9_]{1,15}" required>
+      <p id="wallet-help">Use the wallet you plan to mint with. You'll sign a message to verify ownership. The signature costs no gas.</p>
+      <button id="submit" type="submit" aria-describedby="wallet-help">Connect wallet and apply</button>
+      <p id="status" role="status" aria-live="polite"></p>
+      <noscript><p>Enable JavaScript to submit an application.</p></noscript>
+    </form>
+  </main>
+</body>
+</html>
