@@ -13,7 +13,7 @@ const steps = [
   { link: document.querySelector('[data-post-link="repost"]'), confirmation: document.querySelector("#reposted") },
 ];
 // Set to the official Free Mint GTD post after it is published.
-const officialPost = "";
+const officialPost = "https://x.com/WeAreTOTZ/status/2128904405260910844";
 const postPublished = /^https:\/\/x\.com\/WeAreTOTZ\/status\/\d+$/i.test(officialPost);
 const requirementsConfirmed = () => postPublished &&
   steps.every(({ confirmation }) => !confirmation.disabled && confirmation.checked);
