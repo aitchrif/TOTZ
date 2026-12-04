@@ -43,12 +43,16 @@ button, input { font: inherit; }
 .form h2 { font-size: 1.85rem; }
 .requirements, .availability { margin: .35rem 0 .6rem; color: var(--muted); line-height: 1.4; }
 .availability { padding: .45rem .65rem; border-radius: .55rem; background: #e7f6fa; }
-.post-link { display: inline-block; margin-bottom: .55rem; color: #9e3025; font-weight: 900; text-decoration: underline; text-underline-offset: .18em; }
-fieldset { display: grid; gap: .48rem; min-width: 0; padding: 0; margin: 0; border: 0; }
+.social-steps { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .55rem; padding: 0; margin: .65rem 0; list-style: none; }
+.social-step { display: grid; gap: .36rem; align-content: start; padding: .55rem; border-radius: .8rem; background: #fff3dc; }
+.post-link { display: block; padding: .45rem .4rem; border-radius: .6rem; background: var(--coral); color: var(--ink); font-weight: 900; text-align: center; }
+.post-link:hover { background: #ff937e; }
+fieldset { display: grid; gap: .48rem; min-width: 0; padding: 0; margin: .75rem 0 0; border: 0; }
 .form label { font-weight: 900; }
 .form input:not([type="checkbox"]) { width: 100%; min-height: 3rem; padding: .65rem .8rem; border: 2px solid #e6ddd1; border-radius: .75rem; background: #faf7f0; color: var(--ink); }
 .check { display: flex; align-items: flex-start; gap: .6rem; padding-block: .2rem; color: var(--muted); }
 .check input { width: 1.05rem; height: 1.05rem; margin: .2rem 0 0; accent-color: var(--ink); }
+.check:has(input:disabled) { opacity: .65; }
 .form button { width: 100%; min-height: 3rem; padding: .65rem; border: 0; border-radius: .82rem; background: var(--ink); color: white; font: 800 1.12rem var(--display); cursor: pointer; }
 .form button:disabled, fieldset:disabled button { background: #655b75; cursor: default; }
 #wallet-help, #status { margin: .55rem 0 0; color: var(--muted); line-height: 1.4; }
