@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#141613">
+  <meta name="description" content="Solve the first TOTZ: GROWN quest and unlock a Ghost frame for your Genesis TOTZ.">
+  <title>Ghost Quest | TOTZ FORGE</title>
+  <link rel="canonical" href="https://www.wearetotz.xyz/forge/ghost">
+  <link rel="icon" type="image/png" href="/assets/totz-mark.png">
+  <link rel="stylesheet" href="/totz-site.css">
+  <link rel="stylesheet" href="/forge-ghost.css">
+  <script type="module" src="/forge-ghost.js"></script>
+</head>
+<body class="totz-grown ghost-page">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <nav class="site-nav site-width" aria-label="Main navigation">
+      <a class="wordmark" href="/"><img class="totz-mark" src="/assets/totz-mark.png" alt="" width="36" height="36">TOTZ</a>
+      <a class="x-link" href="/forge">← Back to FORGE</a>
+    </nav>
+  </header>
+  <main id="main" class="site-width quest-layout">
+    <div class="quest-copy">
+      <p class="label">TOTZ: GROWN</p>
+      <h1>Ghost Quest<span>.</span></h1>
+      <p>Find what lights Ghost’s path. Anyone can solve the riddle. Genesis holders can save the badge and download a profile picture with their own TOTZ in the Ghost frame.</p>
+      <a class="quest-link clue-link" href="#ghost-clue">Look at the clue ↓</a>
+
+      <form id="ghost-puzzle" class="quest-panel">
+        <fieldset>
+          <legend>What lights Ghost’s path after dark?</legend>
+          <label class="quest-option"><input type="radio" name="answer" value="lantern" required> A lantern</label>
+          <label class="quest-option"><input type="radio" name="answer" value="moon"> The full moon</label>
+          <label class="quest-option"><input type="radio" name="answer" value="fireflies"> A trail of fireflies</label>
+        </fieldset>
+        <button class="site-button site-button-primary" type="submit">Check answer <span aria-hidden="true">→</span></button>
+        <p id="puzzle-status" class="quest-status" role="status"></p>
+      </form>
+
+      <form id="ghost-claim" class="quest-panel" hidden>
+        <h2 id="reward-title" tabindex="-1">Claim your Genesis frame</h2>
+        <p>Enter the number of a TOTZ Genesis NFT in your wallet. You’ll sign a gas-free message to verify ownership. Each wallet can earn one badge.</p>
+        <label for="genesis-number">Genesis NFT number</label>
+        <input id="genesis-number" name="tokenId" type="number" min="1" max="4000" step="1" inputmode="numeric" required placeholder="e.g. 1474">
+        <a class="quest-link" href="/staking">Find your Genesis number in Soft Staking ↗</a>
+        <button id="claim-button" class="site-button site-button-primary" type="submit">Connect wallet and claim</button>
+      </form>
+
+      <div class="quest-wallet-help">
+        <button id="restore-button" class="quest-link" type="button">Find a saved badge</button>
+        <p>On mobile, open this page in your wallet’s browser.</p>
+      </div>
+      <p id="claim-status" class="quest-status" role="status"></p>
+      <noscript><p>Enable JavaScript to play the Ghost Quest.</p></noscript>
+    </div>
+
+    <div>
+      <figure id="ghost-clue" class="quest-art">
+        <img src="/assets/grown-ghost.webp" alt="Ghost beneath a full moon with bats in the night sky" width="1254" height="1254" fetchpriority="high">
+        <figcaption>Ghost <span>Look closely for the clue.</span></figcaption>
+      </figure>
+
+      <section id="ghost-badge" class="quest-panel quest-badge" aria-labelledby="badge-title" hidden>
+        <p class="label">Quest complete</p>
+        <h2 id="badge-title">Ghost badge saved</h2>
+        <p id="badge-details"></p>
+        <canvas id="profile-picture" width="1080" height="1080" aria-label="Your TOTZ Genesis with the Ghost frame" role="img" hidden></canvas>
+        <p id="image-status" class="quest-status" role="status"></p>
+        <div class="badge-actions">
+          <button id="download-picture" class="site-button site-button-primary" type="button" hidden>Download profile picture</button>
+          <button id="retry-picture" class="site-button site-button-secondary" type="button" hidden>Retry loading the picture</button>
+        </div>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

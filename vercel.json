@@ -3,6 +3,10 @@
   "cleanUrls": true,
   "rewrites": [
     {
+      "source": "/forge/ghost",
+      "destination": "/forge-ghost"
+    },
+    {
       "source": "/forge/guide",
       "destination": "/forge-guide"
     },
