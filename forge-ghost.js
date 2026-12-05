@@ -1,6 +1,6 @@
 const API = 'https://yymwpnztjlyfxongwmsw.supabase.co/functions/v1/totz-ghost-quest';
 const CID = 'QmSuozQEVRcxNSwn7huCb8sZMhqhedENfMNRsYwEVBZm1K';
-const gateways = ['https://ipfs.io/ipfs', 'https://dweb.link/ipfs', 'https://gateway.pinata.cloud/ipfs'];
+const gateways = ['https://gateway.pinata.cloud/ipfs', 'https://ipfs.io/ipfs', 'https://dweb.link/ipfs'];
 const $ = (id) => document.getElementById(id);
 const puzzle = $('ghost-puzzle');
 const claim = $('ghost-claim');
