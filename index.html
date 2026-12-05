@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f7f7ef">
+  <meta name="theme-color" content="#b1fa01">
   <meta name="description" content="The official home of TOTZ. Meet TOTZ: GROWN, explore the Genesis collection, and access FORGE, soft staking and rewards.">
   <title>TOTZ | Born onchain</title>
   <link rel="canonical" href="https://www.wearetotz.xyz/">
@@ -11,12 +11,13 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/totz-site.css">
+<link rel="icon" type="image/png" href="/assets/totz-mark.png">
 </head>
 <body class="totz-home">
   <a class="skip-link" href="#main">Skip to content</a>
   <div class="site-header">
     <nav class="site-nav site-width" aria-label="Main navigation">
-      <a class="wordmark" href="/" aria-current="page"><span class="brand-mark"><img src="/assets/totz-logo.png" alt="" width="28" height="28"></span>TOTZ</a>
+      <a class="wordmark" href="/" aria-current="page"><img class="totz-mark" src="/assets/totz-mark.png" alt="" width="36" height="36">TOTZ</a>
       <div class="nav-links">
         <a href="/grown">GROWN</a>
         <a href="#genesis">Genesis</a>
@@ -44,6 +45,7 @@
           <img src="/assets/grown-ghost.webp" alt="Ghost from TOTZ: GROWN, in a white hood beneath a full moon" width="1254" height="1254" fetchpriority="high">
           <span class="art-label">TOTZ: GROWN</span>
         </div>
+        <img class="hero-seal" src="/assets/totz-mark.png" alt="" width="64" height="64">
         <figcaption><strong>GHOST</strong><span>GROWN Collection</span></figcaption>
       </figure>
     </header>
@@ -86,7 +88,7 @@
   </main>
   <footer class="site-footer">
     <div class="site-width footer-inner">
-      <div><a class="wordmark" href="/"><span class="brand-mark"><img src="/assets/totz-logo.png" alt="" width="28" height="28" loading="lazy"></span>TOTZ</a><span>© 2026 TOTZ</span></div>
+      <div><a class="wordmark" href="/"><img class="totz-mark" src="/assets/totz-mark.png" alt="" width="36" height="36" loading="lazy">TOTZ</a><span>© 2026 TOTZ</span></div>
       <nav aria-label="Footer navigation">
         <a href="/grown">GROWN</a><a href="#genesis">Genesis</a><a href="/forge">FORGE</a><a href="/staking">Staking</a><a href="/rewards">Rewards</a>
         <a href="https://x.com/WeAreTOTZ" target="_blank" rel="noopener">X</a><a href="https://discord.gg/HacbfsabF" target="_blank" rel="noopener">Discord</a>
@@ -95,5 +97,6 @@
   </footer>
   <script data-home-art-slider></script>
   <script src="/totz-ui-brand.js"></script>
+  <script src="/totz-home-motion.js" defer></script>
 </body>
 </html>

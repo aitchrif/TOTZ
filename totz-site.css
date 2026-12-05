@@ -2,7 +2,7 @@
   --totz-ink: #141613;
   --totz-paper: #f7f7ef;
   --totz-white: #fff;
-  --totz-lime: #b5ff00;
+  --totz-lime: #b1fa01;
   --totz-muted: #535851;
   --totz-line: #d5d8cd;
   --totz-display: "Archivo Black", "Arial Black", system-ui, sans-serif;
@@ -18,7 +18,7 @@
 :where(.totz-home, .totz-grown) * { box-sizing: border-box; }
 :where(.totz-home, .totz-grown) a { color: inherit; text-decoration: none; }
 :where(.totz-home, .totz-grown) :is(h1, h2, h3, p, figure) { margin: 0; }
-:where(.totz-home, .totz-grown) :is(a, input, select, button):focus-visible {
+:where(.totz-home, .totz-grown, .totz-tool-page) :is(a, input, select, button):focus-visible {
   outline: 3px solid #486600;
   outline-offset: 4px;
 }
@@ -38,15 +38,14 @@
 .site-header { border-bottom: 1px solid var(--totz-line); background: var(--totz-white); }
 .site-nav { display: flex; justify-content: space-between; align-items: center; min-height: 72px; gap: 20px; }
 .wordmark { display: inline-flex; align-items: center; gap: 8px; font: 1.4rem/1 var(--totz-display); letter-spacing: -.075em; }
-.brand-mark { display: grid; width: 38px; height: 38px; place-items: center; border-radius: 50%; background: var(--totz-lime); }
-.brand-mark img { display: block; filter: brightness(0); object-fit: contain; }
+.totz-mark { display: block; flex: none; border: 1px solid #14161324; border-radius: 50%; background: var(--totz-lime); object-fit: cover; }
 .nav-links { display: flex; align-items: center; gap: clamp(12px, 2.5vw, 34px); }
 .nav-links a, .x-link { font-weight: 900; font-size: .89rem; }
 .nav-links a { padding: 10px 0; }
 .nav-links a:hover, .footer-inner nav a:hover { text-decoration: underline 2px; text-underline-offset: 5px; }
 .x-link { display: inline-flex; align-items: center; gap: 7px; padding: 8px 12px; border: 1px solid var(--totz-line); border-radius: 6px; white-space: nowrap; }
 .x-link:hover { border-color: var(--totz-ink); }
-.label { display: flex; align-items: center; gap: 9px; font-size: .78rem; font-weight: 900; letter-spacing: .13em; text-transform: uppercase; }
+:where(.totz-home, .totz-grown) .label { display: flex; align-items: center; gap: 9px; font-size: .78rem; font-weight: 900; letter-spacing: .13em; text-transform: uppercase; }
 .site-button {
   display: inline-flex;
   justify-content: space-between;
@@ -97,6 +96,7 @@
 .hero-description { max-width: 35ch; margin-top: 8px; color: var(--totz-muted); }
 .hero-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; }
 .hero-art {
+  position: relative;
   min-width: 0;
   padding: 8px;
   border: 1px solid var(--totz-ink);
@@ -106,6 +106,18 @@
 }
 .hero-art-image { position: relative; overflow: hidden; border-radius: 9px; background: #161e30; }
 .hero-art-image img { display: block; width: 100%; height: auto; aspect-ratio: 1.16; object-fit: cover; object-position: center 41%; }
+.hero-seal {
+  position: absolute;
+  top: clamp(18px, 2vw, 29px);
+  right: clamp(18px, 2vw, 29px);
+  width: clamp(42px, 7vw, 64px);
+  height: auto;
+  border: 2px solid var(--totz-ink);
+  border-radius: 50%;
+  box-shadow: 3px 3px 0 var(--totz-ink);
+  transform: rotate(11deg);
+  pointer-events: none;
+}
 .art-label {
   position: absolute;
   inset: 12px auto auto 12px;
@@ -127,7 +139,7 @@
   letter-spacing: -.055em;
 }
 .tools-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin-top: 26px; }
-.tool-card {
+.totz-home .tool-card {
   display: block;
   min-width: 0;
   padding: clamp(16px, 2.2vw, 27px);
@@ -136,17 +148,17 @@
   background: #242721;
   transition: translate .16s ease, border-color .16s ease;
 }
-.tool-card:hover { translate: 0 -3px; border-color: var(--totz-lime); }
-.tool-card:focus-visible { outline-color: var(--totz-lime); }
-.tool-forge { border-color: var(--totz-lime); background: var(--totz-lime); color: var(--totz-ink); }
-.tool-forge:focus-visible { outline-color: var(--totz-white); }
-.tool-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 26px; }
-.tool-icon { display: grid; width: 42px; height: 42px; place-items: center; border-radius: 6px; background: #373b32; color: var(--totz-white); font: 1.35rem/1 system-ui, sans-serif; }
-.tool-forge .tool-icon { background: var(--totz-ink); }
-.tool-arrow { font-size: 1.2rem; }
-.tool-card h3 { font: clamp(1.05rem, 2.25vw, 1.7rem)/1.12 var(--totz-display); letter-spacing: -.045em; }
-.tool-card p { max-width: 29ch; margin-top: 7px; color: #e0e2db; font-size: .92rem; }
-.tool-forge p { color: #293802; }
+.totz-home .tool-card:hover { translate: 0 -3px; border-color: var(--totz-lime); }
+.totz-home .tool-card:focus-visible { outline-color: var(--totz-lime); }
+.totz-home .tool-forge { border-color: var(--totz-lime); background: var(--totz-lime); color: var(--totz-ink); }
+.totz-home .tool-forge:focus-visible { outline-color: var(--totz-white); }
+.totz-home .tool-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 26px; }
+.totz-home .tool-icon { display: grid; width: 42px; height: 42px; place-items: center; border-radius: 6px; background: #373b32; color: var(--totz-white); font: 1.35rem/1 system-ui, sans-serif; }
+.totz-home .tool-forge .tool-icon { background: var(--totz-ink); }
+.totz-home .tool-arrow { font-size: 1.2rem; }
+.totz-home .tool-card h3 { font: clamp(1.05rem, 2.25vw, 1.7rem)/1.12 var(--totz-display); letter-spacing: -.045em; }
+.totz-home .tool-card p { max-width: 29ch; margin-top: 7px; color: #e0e2db; font-size: .92rem; }
+.totz-home .tool-forge p { color: #293802; }
 
 .genesis-section { display: grid; grid-template-columns: minmax(0, .72fr) minmax(0, 1fr); gap: clamp(22px, 6vw, 88px); align-items: center; padding-block: clamp(38px, 6vw, 76px); }
 .genesis-section > img { display: block; width: 100%; height: auto; aspect-ratio: 1.45; object-fit: cover; border: 1px solid var(--totz-ink); border-radius: 10px; }
@@ -181,6 +193,72 @@
 }
 .totz-tool-page .btn.primary { color: var(--totz-ink); background: var(--totz-lime); }
 .totz-tool-page .totz-top-accent { background: var(--totz-lime); }
+.totz-tool-page nav:has(> .logo) {
+  gap: 12px;
+  flex-wrap: wrap;
+  border-bottom: 1px solid var(--totz-line);
+}
+.totz-tool-page nav:has(> .logo) .nav-actions { flex-wrap: wrap; }
+.totz-tool-page nav > .logo { font: 1.35rem/1 var(--totz-display); letter-spacing: -.06em; }
+.totz-tool-page :is(.card, .connect-card, .scanner, .scan-card) { border-radius: 16px; }
+.totz-tool-page .access-card:not(.unlocked) { background: linear-gradient(135deg, #141613, #34392d); }
+.totz-discord-link-page { background: linear-gradient(155deg, #edf1e3, var(--totz-paper)); }
+.totz-discord-link-page .brand { display: flex; align-items: center; gap: 9px; }
+.totz-discord-link-page #linkBtn { background: var(--totz-lime); color: var(--totz-ink); }
+.totz-sweep-demo-page :is(th, footer) { background: var(--totz-paper); }
+
+@keyframes totz-enter {
+  from { opacity: .62; translate: 0 14px; }
+  to { opacity: 1; translate: 0 0; }
+}
+@keyframes totz-art-in {
+  from { opacity: .7; scale: 1.065; }
+  to { opacity: 1; scale: 1; }
+}
+@keyframes totz-sheen {
+  from { translate: -90% 0; opacity: 0; }
+  24% { opacity: .8; }
+  76% { opacity: .8; }
+  to { translate: 90% 0; opacity: 0; }
+}
+@keyframes totz-seal-in {
+  from { opacity: 0; transform: translateY(-7px) rotate(-28deg) scale(.72); }
+  65% { opacity: 1; transform: translateY(1px) rotate(16deg) scale(1.07); }
+  to { opacity: 1; transform: rotate(11deg) scale(1); }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .totz-home .hero-copy { animation: totz-enter .68s cubic-bezier(.2,.7,.3,1) both; }
+  .totz-home .hero-art { animation: totz-enter .78s .08s cubic-bezier(.2,.7,.3,1) both; }
+  .totz-home .hero-art-image img { animation: totz-art-in .96s .12s ease-out both; }
+  .totz-home .hero-art-image::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(110deg, transparent 32%, #e9ffab40 49%, transparent 65%);
+    animation: totz-sheen 1.24s .24s ease-in-out both;
+    pointer-events: none;
+  }
+  .totz-home .hero-seal { animation: totz-seal-in .6s .54s cubic-bezier(.22,.73,.34,1) both; }
+  .totz-grown .stage { animation: totz-enter .62s ease-out both; }
+  .totz-grown #application-fields:not([hidden]) { animation: totz-enter .28s ease-out both; }
+  .site-button span, .totz-home .tool-arrow { transition: translate .18s ease; }
+  .site-button:is(:hover, :focus-visible) span, .totz-home .tool-card:is(:hover, :focus-visible) .tool-arrow { translate: 2px -2px; }
+
+  @supports (animation-timeline: view()) {
+    .totz-home :is(.tool-card, .genesis-section > img) {
+      animation: totz-enter linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 75%;
+    }
+  }
+}
+@media (prefers-reduced-motion: no-preference) and (hover: hover) and (pointer: fine) {
+  .totz-home .hero-art-image {
+    transform: perspective(900px) rotateX(var(--art-tilt-x, 0deg)) rotateY(var(--art-tilt-y, 0deg));
+    transition: transform .22s ease-out;
+  }
+}
 
 @media (min-width: 721px) {
   .totz-home .totz-section-dock { display: none; }
@@ -202,13 +280,13 @@
   .hero-line { margin-top: 15px; }
   .hero-art { margin-right: 6px; box-shadow: 5px 5px 0 var(--totz-ink); }
   .tools-grid, .genesis-section { grid-template-columns: minmax(0, 1fr); }
-  .tool-card { padding: 16px; }
-  .tool-top { margin-bottom: 14px; }
-  .totz-home .totz-section-dock { min-width: 0; width: min(420px, calc(100vw - 20px)); }
-  .totz-home .totz-section-dock a { padding-inline: 3px; gap: 4px; }
-  .totz-home .totz-section-dock .dock-label { font-size: .55rem; }
-  .totz-home .totz-section-dock .dock-icon { width: 21px; flex-basis: 21px; }
+  .totz-home .tool-card { padding: 16px; }
+  .totz-home .tool-top { margin-bottom: 14px; }
+  :is(.totz-home, .totz-tool-page) .totz-section-dock { min-width: 0; width: min(420px, calc(100vw - 20px)); }
+  :is(.totz-home, .totz-tool-page) .totz-section-dock a { padding-inline: 3px; gap: 4px; }
+  :is(.totz-home, .totz-tool-page) .totz-section-dock .dock-label { font-size: .55rem; }
+  :is(.totz-home, .totz-tool-page) .totz-section-dock .dock-icon { width: 21px; flex-basis: 21px; }
 }
 @media (prefers-reduced-motion: reduce) {
-  .site-button, .tool-card { transition: none; }
+  .site-button, .totz-home .tool-card { transition: none; }
 }
