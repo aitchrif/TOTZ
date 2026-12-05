@@ -4,6 +4,12 @@ Last updated: 2026-10-31
 Project owner workspace: aitchrif/TOTZ
 Status: PLANNING / PRE-LAUNCH — This record distinguishes confirmed direction from proposals. Do not treat it as an allowlist or executed snapshot.
 
+## 2026-12-05 — Ghost Quest pilot
+
+- The public riddle lives at `/forge/ghost` and is linked from FORGE and GROWN. Solving it opens the Genesis holder claim form.
+- The quest verifies wallet control with a signed message and checks current ownership of the selected TOTZ Genesis NFT on Robinhood Chain. Each wallet can save one off-chain badge and download a framed PNG featuring that NFT.
+- Badges can be restored after signing in again. The quest does not modify staking balances, GROWN application records, or mint allocations.
+
 ## 2026-12-04 — Community Free Mint GTD applications
 
 - The homepage links to the single public GROWN application page at `/grown`. The older `/grown-gtd` and `/grown-giveaway` links redirect to it. The old giveaway page was retired and its historical records were preserved.

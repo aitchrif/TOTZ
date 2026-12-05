@@ -1,0 +1,64 @@
+.ghost-page { background: var(--totz-ink); color: var(--totz-paper); }
+.ghost-page .site-header { color: var(--totz-ink); }
+.ghost-page .quest-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, .92fr);
+  align-items: start;
+  gap: clamp(26px, 5vw, 70px);
+  padding-block: clamp(32px, 6vw, 76px);
+}
+.ghost-page .quest-copy > .label { color: var(--totz-lime); }
+.ghost-page h1 { margin-top: 10px; font: clamp(2.6rem, 6.8vw, 6.3rem)/.92 var(--totz-display); letter-spacing: -.065em; }
+.ghost-page h1 span { color: var(--totz-lime); }
+.ghost-page .quest-copy > p:not(.label) { margin-top: 15px; max-width: 49ch; color: #d0d5c7; }
+.ghost-page .quest-art {
+  padding: 7px;
+  border: 1px solid #141613;
+  border-radius: 15px;
+  background: var(--totz-lime);
+  color: var(--totz-ink);
+  box-shadow: 5px 5px 0 #506427;
+}
+.ghost-page .quest-art img { display: block; width: 100%; height: auto; border-radius: 9px; }
+.ghost-page .quest-art figcaption { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 5px 14px; padding: 7px 5px 0; font-weight: 900; }
+.ghost-page .quest-panel {
+  margin-top: 20px;
+  padding: clamp(13px, 3vw, 24px);
+  border: 1px solid #50574a;
+  border-radius: 12px;
+  background: #22261f;
+}
+.ghost-page .quest-panel h2, .ghost-page .quest-panel legend { font-size: 1.18rem; font-weight: 900; }
+.ghost-page .quest-panel p { margin-top: 7px; color: #d0d5c7; }
+.ghost-page .quest-panel fieldset { display: grid; gap: 6px; min-inline-size: 0; padding: 0; border: 0; margin: 0; }
+.ghost-page .quest-panel legend { margin-bottom: 10px; padding: 0; }
+.ghost-page .quest-option { display: flex; gap: 10px; align-items: center; min-height: 42px; padding: 7px 9px; border: 1px solid #58604f; border-radius: 6px; cursor: pointer; }
+.ghost-page .quest-option:has(input:checked) { border-color: var(--totz-lime); background: #303a22; }
+.ghost-page .quest-option input { margin: 0; accent-color: var(--totz-lime); }
+.ghost-page .quest-panel .site-button { margin-top: 13px; color: var(--totz-ink); font-family: inherit; cursor: pointer; }
+.ghost-page .quest-panel .site-button-secondary { border-color: var(--totz-line); color: var(--totz-paper); }
+.ghost-page .quest-panel .site-button-secondary:hover { background: #343b30; }
+.ghost-page .quest-panel .site-button:disabled { opacity: .6; cursor: wait; }
+.ghost-page #ghost-claim label { display: block; margin-top: 13px; font-weight: 900; }
+.ghost-page #genesis-number { display: block; width: min(100%, 200px); border: 1px solid #727c67; border-radius: 6px; padding: 9px; margin: 5px 0; background: #141613; color: var(--totz-paper); font: inherit; }
+.ghost-page .quest-wallet-help { margin-top: 14px; font-size: .86rem; }
+.ghost-page .quest-wallet-help p { color: #d0d5c7; }
+.ghost-page .quest-link { display: block; padding: 0; border: 0; background: transparent; color: var(--totz-lime); font: inherit; font-weight: 900; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+.ghost-page .quest-link:disabled { opacity: .6; cursor: wait; }
+.ghost-page .clue-link { display: none; margin-top: 10px; }
+.ghost-page .quest-status:not(:empty) { margin-top: 10px; color: #e2ebd6; }
+.ghost-page .quest-status[data-tone="error"] { color: #ffb8a4; }
+.ghost-page .quest-status[data-tone="success"] { color: var(--totz-lime); }
+.ghost-page .quest-badge { margin-top: 0; }
+.ghost-page .quest-badge .label { margin: 0 0 5px; color: var(--totz-lime); }
+.ghost-page canvas { display: block; margin-top: 12px; width: 100%; height: auto; border: 1px solid #50574a; border-radius: 8px; }
+.ghost-page :is(a, input, button, h2):focus-visible { outline-color: var(--totz-lime); }
+.ghost-page .site-header :is(a, button):focus-visible { outline-color: #486600; }
+@media (max-width: 760px) {
+  .ghost-page .quest-layout { grid-template-columns: minmax(0, 1fr); }
+  .ghost-page .quest-art { margin-right: 5px; }
+  .ghost-page .clue-link:not([hidden]) { display: inline-block; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .ghost-page .quest-art, .ghost-page :is(#ghost-claim, #ghost-badge):not([hidden]) { animation: totz-enter .44s ease-out both; }
+}
