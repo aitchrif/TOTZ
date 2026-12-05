@@ -20,10 +20,13 @@ nav{display:flex;justify-content:space-between;align-items:center;padding:20px 0
 @media(max-width:920px){.stats{grid-template-columns:repeat(3,1fr)}.verdict{grid-template-columns:1fr}.owner-grid,.workspace-grid{grid-template-columns:1fr}.owner-action{text-align:left}}
 @media(max-width:650px){.wrap{padding-left:4vw;padding-right:4vw}.tool-nav{width:100%;border-radius:20px}.tool-nav a{flex:1;padding:9px 8px;font-size:.61rem}.scan-form{grid-template-columns:1fr}.scan-form .btn{width:100%}.card{padding:17px}.stats{grid-template-columns:1fr 1fr}.collection-banner,.table-head,.workspace-top{align-items:flex-start;flex-direction:column}.table-actions{width:100%}.table-actions .btn{flex:1}.hero{padding-top:36px}}
 </style>
+<meta name="theme-color" content="#b1fa01">
+<link rel="icon" type="image/png" href="/assets/totz-mark.png">
+<link rel="stylesheet" href="/totz-site.css">
 </head>
-<body>
+<body class="totz-tool-page">
 <div class="wrap">
-<nav><a class="logo" href="/"><span class="dot"></span>TOTZ</a><a class="pill" href="/forge">X-RAY</a></nav>
+<nav><a class="logo" href="/"><img class="totz-mark" src="/assets/totz-mark.png" alt="" width="36" height="36">TOTZ</a><a class="pill" href="/forge">X-RAY</a></nav>
 <div class="tool-nav"><a class="live" href="/forge">◉ X-RAY</a><a href="/forge/epochs">⚒ EPOCHS</a><a href="/forge/my-epochs">◫ MY EPOCHS</a><a class="active" href="/forge/floor-guard">⚠ FLOOR GUARD</a></div>
 
 <section class="hero">
